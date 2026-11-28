@@ -1,0 +1,30 @@
+{
+  "name": "srpski-vokativ",
+  "version": "1.0.0",
+  "description": "Vokativ (5. padež) ličnih imena na srpskom: Milica → Milice, Maja → Majo, Miloš → Milošu. Latinica i ćirilica, bez zavisnosti. Serbian vocative case for personal names.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["src", "dist", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "node scripts/build-cjs.js",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["serbian", "srpski", "vokativ", "vocative", "grammar", "gramatika", "i18n", "names", "imena", "cyrillic", "ćirilica", "latinica", "padež"],
+  "author": "Tasha (https://github.com/tashatoshic18)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/tashatoshic18/srpski-vokativ.git" },
+  "bugs": { "url": "https://github.com/tashatoshic18/srpski-vokativ/issues" },
+  "homepage": "https://github.com/tashatoshic18/srpski-vokativ#readme",
+  "engines": { "node": ">=16" },
+  "sideEffects": false
+}
